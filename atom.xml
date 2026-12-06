@@ -1904,7 +1904,7 @@ Zaver的代码风格参考了Nginx的风格，所以在可读性上非常高。�
 
 <h4>邮件推送</h4>
 
-<p>Mutt是一个命令行邮件发送工具，能达到我们的目的，设置请参考我的<a href="http://wiki.zyearn.com/tool/mutt.html">wiki</a>。</p>
+<p>Mutt是一个命令行邮件发送工具，能达到我们的目的。</p>
 
 <h3>设置cron</h3>
 
